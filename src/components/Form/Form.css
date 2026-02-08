@@ -1,0 +1,22 @@
+form {
+    width: 960px;
+    text-align: center;
+}
+
+.comment {
+    width: 100%;
+    border: 1px solid #007bff;
+    height: 50px;
+    margin: 50px;
+}
+
+.success-message {
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+

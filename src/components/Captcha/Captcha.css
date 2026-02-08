@@ -1,0 +1,67 @@
+.captcha-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+:root {
+    --green: #4CAF50;
+    --blue: #007bff;
+    --btn: #0056b3;
+    --btn-dis: #cccccc;
+}
+
+.captcha-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin-bottom: 20px;
+}
+.captcha-item {
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+.captcha-item:hover {
+    border: 3px solid var(--green);
+}
+
+.captcha-item.selected {
+     border: 3px solid  var(--blue);
+
+
+}
+
+.captcha-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.captcha-submit {
+    padding: 10px 30px;
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.captcha-submit:hover {
+    background-color: var(--btn);
+}
+
+.captcha-submit:disabled {
+    background-color: var(--btn-dis);
+    cursor: not-allowed;
+}
+
+.fail-message{
+    color: #ff0000;
+    text-align: center;
+    margin: 20px auto;
+    font-weight: 600;
+}
